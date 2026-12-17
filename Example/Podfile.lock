@@ -1,0 +1,27 @@
+PODS:
+  - MMKV (2.4.0):
+    - MMKVCore (~> 2.4.0)
+  - MMKVCore (2.4.0)
+  - MossKit (1.0.0):
+    - MMKV (~> 2.4)
+
+DEPENDENCIES:
+  - MossKit (from `../`)
+
+SPEC REPOS:
+  trunk:
+    - MMKV
+    - MMKVCore
+
+EXTERNAL SOURCES:
+  MossKit:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  MMKV: 86859fdfa2b0b21db1fd6e48788474a6416a2c77
+  MMKVCore: 3d16ce9f7d411e135020915fde98a056859a1efa
+  MossKit: ac3e0c4872eb507caeed12aaf3a84dab7f02fab4
+
+PODFILE CHECKSUM: fe099846a0567a600631f54dd6d8ac47834bc31f
+
+COCOAPODS: 1.16.2

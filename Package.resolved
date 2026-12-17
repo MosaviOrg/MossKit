@@ -1,0 +1,15 @@
+{
+  "originHash" : "a08c8daec454fb334664c8c23bc233170a2b9baa597a5ef6a0ae1baf1508ff7d",
+  "pins" : [
+    {
+      "identity" : "mmkv",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Tencent/MMKV.git",
+      "state" : {
+        "revision" : "23d652c17e8c2023bb50f1c92e862a2304eaa2a2",
+        "version" : "2.4.0"
+      }
+    }
+  ],
+  "version" : 3
+}

@@ -1,0 +1,13 @@
+use_frameworks!
+
+platform :ios, '15.0'
+
+target 'iOSMossKit_Example' do
+  pod 'MossKit', :path => '../'
+
+  target 'iOSMossKit_Tests' do
+    inherit! :search_paths
+
+
+  end
+end
